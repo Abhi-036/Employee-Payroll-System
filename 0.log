@@ -1,0 +1,22 @@
+2025-11-03T07:19:49.728Z [INFO] ----------------------invoke generate_upgrade_plan_for_java_project----------------------
+2025-11-03T07:19:49.729Z [INFO] [Tool.invoke]({name: generate_upgrade_plan_for_java_project, input: {
+  "projectPath": "c:\\Users\\ABHISEK\\Downloads\\JAVA Project",
+  "targetJavaVersion": "21"
+}}).
+2025-11-03T07:19:49.730Z [INFO] [Plan.tryStartTask]({tool:generate_upgrade_plan_for_java_project, nextTask:{type:undefined, tool:undefined}}
+2025-11-03T07:19:49.730Z [INFO] [Plan.tryStartTask]: no next task, create new one.
+2025-11-03T07:19:49.730Z [INFO] [Plan.createTaskAtStart]({tool: generate_upgrade_plan_for_java_project, input: {
+  "projectPath": "c:\\Users\\ABHISEK\\Downloads\\JAVA Project",
+  "targetJavaVersion": "21",
+  "sessionId": "20251103071949"
+}}).
+2025-11-03T07:19:49.731Z [INFO] [Plan.tryStartTask]: starting task generatePlan
+2025-11-03T07:19:49.731Z [INFO] [Task.start](): Starting task generatePlan
+2025-11-03T07:19:49.732Z [INFO] [Task.start](1): Started task generatePlan
+2025-11-03T07:19:49.735Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-03T08:14:18.291Z [INFO] Copilot user info:undefined
+2025-11-03T08:14:18.293Z [WARN] "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.
+2025-11-03T08:14:18.294Z [ERROR] [Tool.invoke] error occurs when invoking tool generate_upgrade_plan_for_java_project: UnsupportedCopilotPlanError: "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.. Please upgrade your GitHub Copilot plan to use this feature or upgrading this project using other tools you prefer..
+2025-11-03T08:14:18.295Z [INFO] [Task.complete](1): Completing task generatePlan
+2025-11-03T08:14:18.295Z [INFO] ----------------------invoked generate_upgrade_plan_for_java_project----------------------
+2025-11-03T08:14:18.296Z [INFO] [Task.complete](1): Completed task generatePlan
